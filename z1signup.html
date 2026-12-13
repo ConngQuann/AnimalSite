@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Creation</title>
+</head>
+<body>
+    <div id="custom-alert" class="slide-alert"></div>
+    <div class="center">
+        <form id="upform" class="formhold" onsubmit="Up(event)" novalidate>
+            <h2 id="insuc">Sign Up</h2>
+
+            <input class="inpu" type="text" id="up-user" placeholder="Enter Username">
+            <span class="error-msg" id="err-user">Invalid username<br>(Just enter something)</span>
+
+            <input class="inpu" type="email" id="up-email" placeholder="Enter Email">
+            <span class="error-msg" id="err-email">Invalid email <br>(Must follow the format of [text]@[text].[text])</span>
+
+            <input class="inpu" type="password" id="up-pass" placeholder="Enter Password">
+            <span class="error-msg" id="err-pass">Invalid password <br>(Must have one upper, lower, number and special character)</span>
+
+            <div class="terminate">
+            <input class="term" type="checkbox" id="up-check" placeholder="Enter Password">
+            <span class="termination">I agree to the terms and conditions of this web</span>
+            </div>
+            <span style="margin-bottom: 5px;margin-top: -5px;" class="error-msg" id="err-check">Agree to the terms</span>
+            <a href="zmalware.html" class="goodbye-account">The Malicious Terms and Conditions</a>
+
+            <button class="sngin" type="submit">Sign Up</button>
+        </form>
+    </div>
+            <a href="index.html" class="disbtn" onclick="hide()">Already created an account?</a>
+    <script src="script.js"></script>
+</body>
+</html>
