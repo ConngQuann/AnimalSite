@@ -1,29 +1,117 @@
-<!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="style.css">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Animal Site</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <div class="darkemomanipulator" id="dark"></div>
-    <div id="custom-alert" class="slide-alert"></div>
+    <div id="acctab" class="acctab">
+        <a href="index.html" class="logbtn" onclick="hide()">Log Out</a>
+        <a href="index.html" class="logbtn" onclick="hide()">Log Out</a>
+        <a href="index.html" class="logbtn" onclick="hide()">Log Out</a>
+        <a href="index.html" class="logbtn" onclick="hide()">Log Out</a>
+    </div>
+    <div id="closeacc" class="closeacc" onclick="Closeacc()">X</div>
+    <div id="abttab" class="abttab">
+        <p class="abtcontext">This page is dedicated to sharing facts about certain animals and showcasing nature's biodiversity.<br><br>Trang này dành cho việc chia sẻ thông tin về các loài động vật và giới thiệu sự đa dạng sinh học trong tự nhiên.</p>
+    </div>
+    <div id="closeabt" class="closeacc" onclick="Closeabt()">X</div>
+    <div id="contab" class="contab">
+        <p class="abtname">Contact Me</p>
+        <p class="abtcon">phamcongquan081012@gmail.com</p> 
+        <p class="abtcon">0702878212</p>
+    </div>
+    <div id="closecon" class="closeacc" onclick="Closecon()">X</div>
+<div id="searchtab" class="searchtab">
+    <h2 class="bigtext">Search Animals</h2>
+    <input type="text" id="searchinpu" class="searchinpu" placeholder="Type an animal name...">
+    <div id="searchresults"></div>
+</div>
+<div class="closeacc" id="closesearch" onclick="Closesearch()">X</div>
+
+<div id="anitab" class="eagletab">
+        <div class="animalshare">
+        <div class="animalcont">
+        <h2 id="aniname" class="abtname">Animal</h2>
+        <p id="anides" class="anicontext">This one has yet to exist</p>
+        </div>
+        <img id="aniimg" class="animaldis" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTypGv20LgVJ1uH6J6KwUg78Gj3T_Yf1XQ8WGvdK7MZAQ&s" alt="Yet to exist">
+        </div>
+    </div>
+    <div id="closeani" class="closeacc" onclick="Closeani()">X</div>
+
+
+    <!-- <div id="eagletab" class="eagletab">
+        <div class="animalshare">
+        <div class="animalcont">
+        <h2 class="abtname">Eagle</h2>
+        <p class="anicontext">Eagles are large, powerful birds of prey known for their keen eyesight, strong talons, and soaring flights.</p>
+        </div>
+        <img class="animaldis" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEoQkbso9bbWLUApxuGLbBhNzzT8Qbq-URQSc-f2TEBQ&s=10" alt="Eagle too lazy to load">
+        </div>
+    </div>
+    <div id="closeeagle" class="closeacc" onclick="Closeeagle()">X</div>
+
+<div id="butttab" class="eagletab">
+        <div class="animalshare">
+        <div class="animalcont">
+        <h2 class="abtname">Monarch Butterfly</h2>
+        <p class="anicontext">Monarch Butterflies are pollinators known for their vibrant orange and brown wings. They are also poisonous and shouldn't be eaten.</p>
+        </div>
+        <img class="animaldis" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkkPN672kKX05bnOGZBa92f5444NY4rKBSBOl0uiQ63A&s=10" alt="Caterpillar currently metamorphosising">
+        </div>
+    </div>
+    <div id="closebutt" class="closeacc" onclick="Closebutt()">X</div>
+
+    <div id="tunatab" class="eagletab">
+        <div class="animalshare">
+        <div class="animalcont">
+        <h2 class="abtname">Bluefin Tuna</h2>
+        <p class="anicontext">Bluefin Tunas are large, warm-blooded carnivorous fish whose biology forces them to forever swin</p>
+        </div>
+        <img class="animaldis" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu3uAHfGzZBMNz3Z61CP0DsyrnWhwgk3JWinJzoZDJCQ&s=10" alt="Caterpillar currently metamorphosising">
+        </div>
+    </div>
+    <div id="closetuna" class="closeacc" onclick="Closetuna()">X</div> -->
+
+    <div class="darkemomanipulator" id="dark"></div>
     <navbar class="mainheading">
+        <div class="whitenav">Animal Index<img class="yestheangrytiger" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUDKjn3U3I2IHVIrrPuvAS2xu4kshTHcAMakbCRB80Iw&s=10"></div>
         <ul class="headnav">
-            <li id="" class="headli">Home</li>
-            <li class="headli">Search</li>
-            <li class="headli">Contacts</li>
-            <li class="headli">About</li>
-            <li class="headli">Accounts</li>
+            <li class="headli" onclick="Search()">Search</li>
+            <li class="headli" onclick="Contact()">Contacts</li>
+            <li class="headli" id="abts" onclick="About()">About</li>
+            <li id="accs" class="headli" onclick="Account()">Accounts</li>
         </ul>
     </navbar>
     <h1 class="hi" id="hello">Hello, World</h1>
-    <div class="animalhold">
-        <img class="animal" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwuevGxxnUcH8sqsMT5nq5D2JQ2TKgPd6QxVa4Ok0FLA&s=10">
-        <div class="name">Eagle</div>
+
+    <div class="aniflex">
+    <div class="animalhold" onclick="Show('Bald Eagle')">
+        <img class="animal" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwuevGxxnUcH8sqsMT5nq5D2JQ2TKgPd6QxVa4Ok0FLA&s=10" alt="Eagle not at nest">
+        <p class="name">Bald Eagle</p>
     </div>
-    <a href="index.html" class="disbtn" onclick="hide()">Log Out</a>
+    <div class="animalhold" onclick="Show('Monarch Butterfly')">
+        <img class="animal" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw7WjF4gkHghC4tnwl38KKjFNqGtT0q_GaXMMmJFiwAQ&s=10" alt="Caterpillar after metamorphosising">
+        <p class="name">Monarch Butterfly</p>
+    </div>
+    <div class="animalhold" onclick="Show('Bluefin Tuna')">
+        <img class="animal" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAXkhp-dFfLBMjSq4ewuAxXD_lqfzZvabE3Xz8N2NsUA&s=10" alt="Tuna swimming">
+        <p class="name">Bluefin Tuna</p>
+    </div>
+    <div class="animalhold" onclick="Show('Cow')">
+        <img class="animal" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiIz0R_qUIsg3W9XEc1GVw-eGKk0KsMJDA80hEmyf8iA&s=10" alt="Cow not eating grass">
+        <p class="name">Cow</p>
+    </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="thename2">Animal Index</div>
+        <div id="hey" class="hey">Hey there</div>
+        <div class="hey">Feel free to give feedback or message me new animals for Animal Index</div>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>
